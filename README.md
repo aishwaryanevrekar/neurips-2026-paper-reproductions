@@ -50,8 +50,7 @@ is public. Nothing here is a smoke test dressed up as a result.
 | Benchmark | Arm | Paper | **Ours** | Gain (paper) | Gain (ours) |
 |---|---|---|---|---|---|
 | **HumanEval** (full, N=164) | Top-k → ADAS | 5.49% → 20.12% | 4.27%±1.58 → **18.90%±3.07** | +14.63pp | **+14.63pp** ✅ *exact match* |
-| **GSM8K** (smoke, N=50) | Top-k → ADAS | 22.67% → 42.46% | 20.0% → **38.0%** | +19.79pp | **+18.0pp** ✅ |
-| **GSM8K** (full, N=1,319) | Top-k → ADAS | 22.67% → 42.46% | *completing now* | +19.79pp | *in flight* |
+| **GSM8K** (full, N=1,319) | Top-k → ADAS | 22.67% → 42.46% | **21.38%±1.13 → 41.09%±1.36** | +19.79pp | **+19.71pp** ✅ |
 
 **Verdict: ✅ VERIFIED on HumanEval at full scale** — the paper's central gain reproduced
 **to the exact decimal point** (+14.63pp in both the paper and our run).
