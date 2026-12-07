@@ -1,0 +1,197 @@
+
+
+Processed prompts:  97%|█████████▋| 2667/2761 [1:05:55<01:19,  1.18it/s, est. speed input: 2134.91 toks/s, output: 259.73 toks/s]
+
+Processed prompts:  97%|█████████▋| 2668/2761 [1:05:56<01:10,  1.33it/s, est. speed input: 2135.77 toks/s, output: 259.70 toks/s]
+
+Processed prompts:  97%|█████████▋| 2669/2761 [1:05:56<00:58,  1.57it/s, est. speed input: 2136.95 toks/s, output: 259.74 toks/s]
+
+Processed prompts:  97%|█████████▋| 2670/2761 [1:05:57<01:04,  1.41it/s, est. speed input: 2137.31 toks/s, output: 259.74 toks/s]
+
+Processed prompts:  97%|█████████▋| 2671/2761 [1:05:57<00:51,  1.74it/s, est. speed input: 2138.31 toks/s, output: 259.72 toks/s]
+
+Processed prompts:  97%|█████████▋| 2672/2761 [1:05:58<00:57,  1.56it/s, est. speed input: 2138.31 toks/s, output: 259.74 toks/s]
+
+Processed prompts:  97%|█████████▋| 2673/2761 [1:06:01<01:53,  1.29s/it, est. speed input: 2137.20 toks/s, output: 259.57 toks/s]
+
+Processed prompts:  97%|█████████▋| 2675/2761 [1:06:01<01:08,  1.25it/s, est. speed input: 2137.53 toks/s, output: 259.57 toks/s]
+
+Processed prompts:  97%|█████████▋| 2676/2761 [1:06:03<01:28,  1.05s/it, est. speed input: 2137.92 toks/s, output: 259.47 toks/s]
+
+Processed prompts:  97%|█████████▋| 2677/2761 [1:06:06<02:12,  1.58s/it, est. speed input: 2136.41 toks/s, output: 259.29 toks/s]
+
+Processed prompts:  97%|█████████▋| 2678/2761 [1:06:06<01:39,  1.20s/it, est. speed input: 2137.10 toks/s, output: 259.30 toks/s]
+
+Processed prompts:  97%|█████████▋| 2679/2761 [1:06:11<02:48,  2.05s/it, est. speed input: 2136.01 toks/s, output: 259.30 toks/s]
+
+Processed prompts:  97%|█████████▋| 2680/2761 [1:06:12<02:37,  1.94s/it, est. speed input: 2135.91 toks/s, output: 259.23 toks/s]
+
+Processed prompts:  97%|█████████▋| 2681/2761 [1:06:13<02:13,  1.67s/it, est. speed input: 2136.16 toks/s, output: 259.20 toks/s]
+
+Processed prompts:  97%|█████████▋| 2683/2761 [1:06:15<01:43,  1.33s/it, est. speed input: 2136.88 toks/s, output: 259.22 toks/s]
+
+Processed prompts:  97%|█████████▋| 2685/2761 [1:06:21<02:34,  2.03s/it, est. speed input: 2135.47 toks/s, output: 258.83 toks/s]
+
+Processed prompts:  97%|█████████▋| 2686/2761 [1:06:25<02:57,  2.36s/it, est. speed input: 2134.88 toks/s, output: 258.76 toks/s]
+
+Processed prompts:  97%|█████████▋| 2687/2761 [1:06:33<04:33,  3.70s/it, est. speed input: 2130.89 toks/s, output: 258.46 toks/s]
+
+Processed prompts:  97%|█████████▋| 2688/2761 [1:06:35<03:59,  3.28s/it, est. speed input: 2130.46 toks/s, output: 258.42 toks/s]
+
+Processed prompts:  97%|█████████▋| 2689/2761 [1:06:38<03:55,  3.27s/it, est. speed input: 2129.57 toks/s, output: 258.28 toks/s]
+
+Processed prompts:  97%|█████████▋| 2690/2761 [1:06:40<03:18,  2.80s/it, est. speed input: 2130.48 toks/s, output: 258.35 toks/s]
+
+Processed prompts:  97%|█████████▋| 2691/2761 [1:06:40<02:28,  2.12s/it, est. speed input: 2131.16 toks/s, output: 258.43 toks/s]
+
+Processed prompts:  98%|█████████▊| 2692/2761 [1:06:45<03:16,  2.85s/it, est. speed input: 2130.22 toks/s, output: 258.49 toks/s]
+
+Processed prompts:  98%|█████████▊| 2693/2761 [1:06:46<02:45,  2.43s/it, est. speed input: 2130.25 toks/s, output: 258.40 toks/s]
+
+Processed prompts:  98%|█████████▊| 2694/2761 [1:06:49<02:46,  2.48s/it, est. speed input: 2129.78 toks/s, output: 258.33 toks/s]
+
+Processed prompts:  98%|█████████▊| 2695/2761 [1:06:49<02:08,  1.95s/it, est. speed input: 2130.56 toks/s, output: 258.43 toks/s]
+
+Processed prompts:  98%|█████████▊| 2696/2761 [1:06:54<03:00,  2.78s/it, est. speed input: 2129.78 toks/s, output: 258.14 toks/s]
+
+Processed prompts:  98%|█████████▊| 2697/2761 [1:06:58<03:07,  2.93s/it, est. speed input: 2128.69 toks/s, output: 257.93 toks/s]
+
+Processed prompts:  98%|█████████▊| 2698/2761 [1:06:59<02:31,  2.40s/it, est. speed input: 2128.86 toks/s, output: 257.86 toks/s]
+
+Processed prompts:  98%|█████████▊| 2699/2761 [1:07:00<02:05,  2.02s/it, est. speed input: 2129.79 toks/s, output: 258.81 toks/s]
+
+Processed prompts:  98%|█████████▊| 2700/2761 [1:07:02<02:06,  2.08s/it, est. speed input: 2129.49 toks/s, output: 258.81 toks/s]
+
+Processed prompts:  98%|█████████▊| 2701/2761 [1:07:03<01:53,  1.88s/it, est. speed input: 2129.71 toks/s, output: 258.78 toks/s]
+
+Processed prompts:  98%|█████████▊| 2702/2761 [1:07:06<02:00,  2.05s/it, est. speed input: 2129.02 toks/s, output: 258.68 toks/s]
+
+Processed prompts:  98%|█████████▊| 2703/2761 [1:07:07<01:49,  1.88s/it, est. speed input: 2129.17 toks/s, output: 258.60 toks/s]
+
+Processed prompts:  98%|█████████▊| 2704/2761 [1:07:11<02:13,  2.34s/it, est. speed input: 2129.32 toks/s, output: 258.45 toks/s]
+
+Processed prompts:  98%|█████████▊| 2705/2761 [1:07:13<02:08,  2.30s/it, est. speed input: 2128.96 toks/s, output: 258.31 toks/s]
+
+Processed prompts:  98%|█████████▊| 2706/2761 [1:07:13<01:32,  1.69s/it, est. speed input: 2129.98 toks/s, output: 258.49 toks/s]
+
+Processed prompts:  98%|█████████▊| 2707/2761 [1:07:15<01:27,  1.63s/it, est. speed input: 2130.27 toks/s, output: 258.39 toks/s]
+
+Processed prompts:  98%|█████████▊| 2708/2761 [1:07:15<01:11,  1.34s/it, est. speed input: 2130.41 toks/s, output: 258.40 toks/s]
+
+Processed prompts:  98%|█████████▊| 2709/2761 [1:07:17<01:11,  1.37s/it, est. speed input: 2130.58 toks/s, output: 258.38 toks/s]
+
+Processed prompts:  98%|█████████▊| 2710/2761 [1:07:22<02:01,  2.38s/it, est. speed input: 2129.62 toks/s, output: 258.20 toks/s]
+
+Processed prompts:  98%|█████████▊| 2711/2761 [1:07:22<01:32,  1.85s/it, est. speed input: 2129.65 toks/s, output: 258.26 toks/s]
+
+Processed prompts:  98%|█████████▊| 2712/2761 [1:07:25<01:38,  2.02s/it, est. speed input: 2129.79 toks/s, output: 258.13 toks/s]
+
+Processed prompts:  98%|█████████▊| 2713/2761 [1:07:26<01:23,  1.74s/it, est. speed input: 2129.30 toks/s, output: 258.07 toks/s]
+
+Processed prompts:  98%|█████████▊| 2714/2761 [1:07:27<01:15,  1.60s/it, est. speed input: 2129.58 toks/s, output: 258.24 toks/s]
+
+Processed prompts:  98%|█████████▊| 2715/2761 [1:07:28<01:09,  1.52s/it, est. speed input: 2128.95 toks/s, output: 258.16 toks/s]
+
+Processed prompts:  98%|█████████▊| 2716/2761 [1:07:29<00:57,  1.27s/it, est. speed input: 2129.90 toks/s, output: 258.35 toks/s]
+
+Processed prompts:  98%|█████████▊| 2717/2761 [1:07:31<01:01,  1.39s/it, est. speed input: 2130.22 toks/s, output: 259.26 toks/s]
+
+Processed prompts:  98%|█████████▊| 2718/2761 [1:07:32<01:01,  1.43s/it, est. speed input: 2129.84 toks/s, output: 259.16 toks/s]
+
+Processed prompts:  99%|█████████▊| 2720/2761 [1:07:33<00:37,  1.10it/s, est. speed input: 2131.28 toks/s, output: 259.41 toks/s]
+
+Processed prompts:  99%|█████████▊| 2721/2761 [1:07:34<00:35,  1.11it/s, est. speed input: 2130.87 toks/s, output: 259.36 toks/s]
+
+Processed prompts:  99%|█████████▊| 2722/2761 [1:07:35<00:42,  1.10s/it, est. speed input: 2130.74 toks/s, output: 259.28 toks/s]
+
+Processed prompts:  99%|█████████▊| 2723/2761 [1:07:37<00:52,  1.37s/it, est. speed input: 2130.24 toks/s, output: 259.18 toks/s]
+
+Processed prompts:  99%|█████████▊| 2724/2761 [1:07:38<00:40,  1.09s/it, est. speed input: 2130.80 toks/s, output: 259.27 toks/s]
+
+Processed prompts:  99%|█████████▊| 2725/2761 [1:07:39<00:35,  1.01it/s, est. speed input: 2131.53 toks/s, output: 259.41 toks/s]
+
+Processed prompts:  99%|█████████▊| 2726/2761 [1:07:39<00:32,  1.06it/s, est. speed input: 2131.69 toks/s, output: 259.44 toks/s]
+
+Processed prompts:  99%|█████████▉| 2727/2761 [1:07:40<00:24,  1.40it/s, est. speed input: 2131.81 toks/s, output: 259.43 toks/s]
+
+Processed prompts:  99%|█████████▉| 2728/2761 [1:07:47<01:29,  2.72s/it, est. speed input: 2129.02 toks/s, output: 258.99 toks/s]
+
+Processed prompts:  99%|█████████▉| 2729/2761 [1:07:48<01:06,  2.07s/it, est. speed input: 2130.48 toks/s, output: 259.03 toks/s]
+
+Processed prompts:  99%|█████████▉| 2730/2761 [1:07:50<01:07,  2.19s/it, est. speed input: 2130.98 toks/s, output: 258.92 toks/s]
+
+Processed prompts:  99%|█████████▉| 2731/2761 [1:07:50<00:50,  1.67s/it, est. speed input: 2132.31 toks/s, output: 259.31 toks/s]
+
+Processed prompts:  99%|█████████▉| 2732/2761 [1:07:51<00:41,  1.42s/it, est. speed input: 2132.84 toks/s, output: 259.27 toks/s]
+
+Processed prompts:  99%|█████████▉| 2733/2761 [1:07:52<00:36,  1.29s/it, est. speed input: 2133.12 toks/s, output: 259.27 toks/s]
+
+Processed prompts:  99%|█████████▉| 2736/2761 [1:07:52<00:14,  1.68it/s, est. speed input: 2136.22 toks/s, output: 259.33 toks/s]
+
+Processed prompts:  99%|█████████▉| 2737/2761 [1:07:53<00:12,  1.94it/s, est. speed input: 2136.70 toks/s, output: 259.36 toks/s]
+
+Processed prompts:  99%|█████████▉| 2738/2761 [1:07:58<00:38,  1.67s/it, est. speed input: 2134.68 toks/s, output: 259.06 toks/s]
+
+Processed prompts:  99%|█████████▉| 2739/2761 [1:07:59<00:30,  1.38s/it, est. speed input: 2135.59 toks/s, output: 259.09 toks/s]
+
+Processed prompts:  99%|█████████▉| 2741/2761 [1:08:00<00:20,  1.01s/it, est. speed input: 2136.15 toks/s, output: 259.20 toks/s]
+
+Processed prompts:  99%|█████████▉| 2742/2761 [1:08:06<00:40,  2.13s/it, est. speed input: 2134.12 toks/s, output: 258.99 toks/s]
+
+Processed prompts:  99%|█████████▉| 2743/2761 [1:08:08<00:38,  2.14s/it, est. speed input: 2134.23 toks/s, output: 259.01 toks/s]
+
+Processed prompts:  99%|█████████▉| 2744/2761 [1:08:10<00:35,  2.11s/it, est. speed input: 2134.10 toks/s, output: 258.99 toks/s]
+
+Processed prompts:  99%|█████████▉| 2745/2761 [1:08:10<00:26,  1.67s/it, est. speed input: 2134.90 toks/s, output: 259.96 toks/s]
+
+Processed prompts:  99%|█████████▉| 2746/2761 [1:08:11<00:21,  1.41s/it, est. speed input: 2135.48 toks/s, output: 260.10 toks/s]
+
+Processed prompts:  99%|█████████▉| 2747/2761 [1:08:14<00:25,  1.79s/it, est. speed input: 2135.08 toks/s, output: 260.06 toks/s]
+
+Processed prompts: 100%|█████████▉| 2748/2761 [1:08:21<00:44,  3.41s/it, est. speed input: 2132.14 toks/s, output: 259.76 toks/s]
+
+Processed prompts: 100%|█████████▉| 2749/2761 [1:08:23<00:35,  2.96s/it, est. speed input: 2131.75 toks/s, output: 259.80 toks/s]
+
+Processed prompts: 100%|█████████▉| 2750/2761 [1:08:27<00:34,  3.15s/it, est. speed input: 2130.90 toks/s, output: 259.81 toks/s]
+
+Processed prompts: 100%|█████████▉| 2751/2761 [1:08:31<00:36,  3.66s/it, est. speed input: 2129.32 toks/s, output: 259.67 toks/s]
+
+Processed prompts: 100%|█████████▉| 2752/2761 [1:08:37<00:36,  4.11s/it, est. speed input: 2127.63 toks/s, output: 259.86 toks/s]
+
+Processed prompts: 100%|█████████▉| 2753/2761 [1:08:40<00:30,  3.75s/it, est. speed input: 2127.80 toks/s, output: 260.23 toks/s]
+
+Processed prompts: 100%|█████████▉| 2754/2761 [1:08:47<00:33,  4.83s/it, est. speed input: 2124.54 toks/s, output: 260.76 toks/s]
+
+Processed prompts: 100%|█████████▉| 2755/2761 [1:09:02<00:47,  7.98s/it, est. speed input: 2116.95 toks/s, output: 260.78 toks/s]
+
+Processed prompts: 100%|█████████▉| 2756/2761 [1:09:09<00:38,  7.62s/it, est. speed input: 2114.36 toks/s, output: 261.34 toks/s]
+
+Processed prompts: 100%|█████████▉| 2757/2761 [1:09:10<00:22,  5.52s/it, est. speed input: 2115.15 toks/s, output: 261.98 toks/s]
+
+Processed prompts: 100%|█████████▉| 2758/2761 [1:09:11<00:12,  4.15s/it, est. speed input: 2115.68 toks/s, output: 262.38 toks/s]
+
+Processed prompts: 100%|█████████▉| 2759/2761 [1:09:23<00:13,  6.60s/it, est. speed input: 2111.15 toks/s, output: 262.59 toks/s]
+
+Processed prompts: 100%|█████████▉| 2760/2761 [1:09:26<00:05,  5.62s/it, est. speed input: 2109.51 toks/s, output: 263.36 toks/s]
+
+Processed prompts: 100%|██████████| 2761/2761 [1:09:31<00:00,  5.26s/it, est. speed input: 2107.48 toks/s, output: 264.06 toks/s]
+
+Processed prompts: 100%|██████████| 2761/2761 [1:09:31<00:00,  5.26s/it, est. speed input: 2107.48 toks/s, output: 264.06 toks/s]
+
+Processed prompts: 100%|██████████| 2761/2761 [1:09:31<00:00,  1.51s/it, est. speed input: 2107.48 toks/s, output: 264.06 toks/s]
+
+============================================================
+Results (2761 samples):
+  is_valid_json: 0.9540
+  is_schema_compliant: 0.9145
+  key_precision: 0.8952
+  key_recall: 0.8837
+  key_f1: 0.8834
+  missing_keys: 1.0391
+  extra_keys: 0.3531
+  value_score: 0.4609
+  overall_bleu: 0.5769
+  total: 2761
+  skipped: 47
+============================================================
+Runner terminated.

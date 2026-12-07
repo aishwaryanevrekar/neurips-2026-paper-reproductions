@@ -1,0 +1,27 @@
+{
+  "config": {
+    "model_name": "Qwen/Qwen3-1.7B",
+    "lora_path": null,
+    "dataset_name": "scrapegraphai/scrapegraph-100k-finetuning",
+    "dataset_revision": "6d2e63dfa6e28cf575fbf096e0def71a544141ee",
+    "max_seq_length": 8192,
+    "max_new_tokens": 4096,
+    "temperature": 0.0,
+    "n_limit": null,
+    "run_label": "full-base"
+  },
+  "model_name": "Qwen/Qwen3-1.7B",
+  "metrics": {
+    "is_valid_json": 0.9482071713147411,
+    "is_schema_compliant": 0.7902933719666787,
+    "key_precision": 0.7260633208683764,
+    "key_recall": 0.73962495510981,
+    "key_f1": 0.726871307584615,
+    "missing_keys": 1.971749366171677,
+    "extra_keys": 2.6124592538935167,
+    "value_score": 0.27333353453989556,
+    "overall_bleu": 0.4554947092396035,
+    "total": 2761,
+    "skipped": 47
+  }
+}

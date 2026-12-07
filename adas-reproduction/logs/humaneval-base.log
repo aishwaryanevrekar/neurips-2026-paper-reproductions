@@ -1,0 +1,41 @@
+RUN: python eval_llada.py --model llada_dist --model_args model_path=GSAI-ML/LLaDA-8B-Base,max_length=2048,gen_length=512,block_length=512,steps=64,sampler=attention_discounted,sampler_variant=confidence_topk,attention_discount_alpha=40,attention_discount_mode=candidate_to_selected,attention_discount_score_rule=additive,attention_discount_selected_uncertainty=confidence_gap,attention_discount_aggregation=sequential,attention_capture_aggregation=last_layer_mean,attention_discount_base_alg=maskgit_plus,temperature=0.0,top_p=1.0 --tasks humaneval_llada_paper --num_fewshot 0 --include_path lm_eval_tasks --batch_size 4 --confirm_run_unsafe_code --output_path /results/adas/full-base-humaneval --limit 100000
+Container terminated due to preemption. Your Function will be restarted with the same input. For more details, see https://modal.com/docs/guide/preemption
+RUN: python eval_llada.py --model llada_dist --model_args model_path=GSAI-ML/LLaDA-8B-Base,max_length=2048,gen_length=512,block_length=512,steps=64,sampler=attention_discounted,sampler_variant=confidence_topk,attention_discount_alpha=40,attention_discount_mode=candidate_to_selected,attention_discount_score_rule=additive,attention_discount_selected_uncertainty=confidence_gap,attention_discount_aggregation=sequential,attention_capture_aggregation=last_layer_mean,attention_discount_base_alg=maskgit_plus,temperature=0.0,top_p=1.0 --tasks humaneval_llada_paper --num_fewshot 0 --include_path lm_eval_tasks --batch_size 4 --confirm_run_unsafe_code --output_path /results/adas/full-base-humaneval --limit 100000
+llada_dist (model_path=GSAI-ML/LLaDA-8B-Base,max_length=2048,gen_length=512,block_length=512,steps=64,sampler=attention_discounted,sampler_variant=confidence_topk,attention_discount_alpha=40,attention_discount_mode=candidate_to_selected,attention_discount_score_rule=additive,attention_discount_selected_uncertainty=confidence_gap,attention_discount_aggregation=sequential,attention_capture_aggregation=last_layer_mean,attention_discount_base_alg=maskgit_plus,temperature=0.0,top_p=1.0), gen_kwargs: (None), limit: 100000.0, num_fewshot: 0, batch_size: 4
+|        Tasks        |Version|  Filter   |n-shot|Metric|   |Value |   |Stderr|
+|---------------------|------:|-----------|-----:|------|---|-----:|---|-----:|
+|humaneval_llada_paper|      1|create_test|     0|pass@1|   |0.0427|±  |0.0158|
+
+
+STDERR tail: 38, 18.52s/it]
+Generating...:  84%|████████▎ | 137/164 [42:13<08:16, 18.40s/it]
+Generating...:  84%|████████▍ | 138/164 [42:32<07:57, 18.38s/it]
+Generating...:  85%|████████▍ | 139/164 [42:49<07:33, 18.16s/it]
+Generating...:  85%|████████▌ | 140/164 [43:07<07:15, 18.13s/it]
+Generating...:  86%|████████▌ | 141/164 [43:26<06:57, 18.17s/it]
+Generating...:  87%|████████▋ | 142/164 [43:45<06:48, 18.55s/it]
+Generating...:  87%|████████▋ | 143/164 [44:04<06:30, 18.59s/it]
+Generating...:  88%|████████▊ | 144/164 [44:22<06:10, 18.53s/it]
+Generating...:  88%|████████▊ | 145/164 [44:41<05:51, 18.50s/it]
+Generating...:  89%|████████▉ | 146/164 [44:59<05:33, 18.53s/it]
+Generating...:  90%|████████▉ | 147/164 [45:17<05:12, 18.36s/it]
+Generating...:  90%|█████████ | 148/164 [45:36<04:54, 18.42s/it]
+Generating...:  91%|█████████ | 149/164 [45:55<04:40, 18.71s/it]
+Generating...:  91%|█████████▏| 150/164 [46:14<04:23, 18.79s/it]
+Generating...:  92%|█████████▏| 151/164 [46:32<04:00, 18.51s/it]
+Generating...:  93%|█████████▎| 152/164 [46:50<03:40, 18.40s/it]
+Generating...:  93%|█████████▎| 153/164 [47:10<03:26, 18.79s/it]
+Generating...:  94%|█████████▍| 154/164 [47:30<03:12, 19.22s/it]
+Generating...:  95%|█████████▍| 155/164 [47:48<02:49, 18.84s/it]
+Generating...:  95%|█████████▌| 156/164 [48:06<02:27, 18.49s/it]
+Generating...:  96%|█████████▌| 157/164 [48:24<02:09, 18.48s/it]
+Generating...:  96%|█████████▋| 158/164 [48:42<01:50, 18.46s/it]
+Generating...:  97%|█████████▋| 159/164 [49:01<01:32, 18.42s/it]
+Generating...:  98%|█████████▊| 160/164 [49:21<01:16, 19.04s/it]
+Generating...:  98%|█████████▊| 161/164 [49:41<00:57, 19.17s/it]
+Generating...:  99%|█████████▉| 162/164 [49:59<00:37, 18.90s/it]
+Generating...:  99%|█████████▉| 163/164 [50:17<00:18, 18.58s/it]
+Generating...: 100%|██████████| 164/164 [50:35<00:00, 18.46s/it]
+Generating...: 100%|██████████| 164/164 [50:35<00:00, 18.51s/it]
+2026-12-06:20:41:44,076 INFO     [lm_eval.loggers.evaluation_tracker:209] Saving results aggregated
+

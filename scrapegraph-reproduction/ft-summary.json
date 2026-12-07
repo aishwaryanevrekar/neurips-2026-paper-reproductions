@@ -1,0 +1,27 @@
+{
+  "config": {
+    "model_name": "scrapegraphai/sgai-qwen3-1.7b",
+    "lora_path": null,
+    "dataset_name": "scrapegraphai/scrapegraph-100k-finetuning",
+    "dataset_revision": "6d2e63dfa6e28cf575fbf096e0def71a544141ee",
+    "max_seq_length": 8192,
+    "max_new_tokens": 4096,
+    "temperature": 0.0,
+    "n_limit": null,
+    "run_label": "full-ft"
+  },
+  "model_name": "scrapegraphai/sgai-qwen3-1.7b",
+  "metrics": {
+    "is_valid_json": 0.9540021731256791,
+    "is_schema_compliant": 0.9145237232886635,
+    "key_precision": 0.8952297585925527,
+    "key_recall": 0.8836877894909776,
+    "key_f1": 0.883418413054776,
+    "missing_keys": 1.039116262223832,
+    "extra_keys": 0.3531329228540384,
+    "value_score": 0.46087823196845085,
+    "overall_bleu": 0.5769340455601707,
+    "total": 2761,
+    "skipped": 47
+  }
+}
