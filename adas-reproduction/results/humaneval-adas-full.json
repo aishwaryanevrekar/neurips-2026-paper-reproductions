@@ -1,0 +1,124 @@
+{
+  "results": {
+    "humaneval_llada_paper": {
+      "alias": "humaneval_llada_paper",
+      "pass@1,create_test": 0.18902439024390244,
+      "pass@1_stderr,create_test": 0.03066683928144955
+    }
+  },
+  "group_subtasks": {
+    "humaneval_llada_paper": []
+  },
+  "configs": {
+    "humaneval_llada_paper": {
+      "task": "humaneval_llada_paper",
+      "dataset_path": "openai/openai_humaneval",
+      "test_split": "test",
+      "doc_to_text": "{{prompt}}",
+      "doc_to_target": "{{test}}\ncheck({{entry_point}})",
+      "unsafe_code": true,
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "def pass_at_k(references: list[str], predictions: list[list[str]], k: list[int] = None):\n    global compute_\n    assert k is not None\n    if isinstance(k, int):\n        k = [k]\n    res = compute_.compute(\n        references=references,\n        predictions=predictions,\n        k=k,\n    )\n    return res[0]\n",
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "k": [
+            1
+          ]
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "<|endoftext|>",
+          "\n\n\n"
+        ],
+        "max_gen_toks": 1024,
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "create_test",
+          "filter": [
+            {
+              "function": "custom",
+              "filter_fn": "<function build_predictions at 0x2b75caf4fc40>"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0
+      }
+    }
+  },
+  "versions": {
+    "humaneval_llada_paper": 1.0
+  },
+  "n-shot": {
+    "humaneval_llada_paper": 0
+  },
+  "higher_is_better": {
+    "humaneval_llada_paper": {
+      "pass_at_k": true
+    }
+  },
+  "n-samples": {
+    "humaneval_llada_paper": {
+      "original": 164,
+      "effective": 164
+    }
+  },
+  "config": {
+    "model": "llada_dist",
+    "model_args": "model_path=GSAI-ML/LLaDA-8B-Base,max_length=2048,gen_length=512,block_length=512,steps=64,sampler=attention_discounted,sampler_variant=attention_discounted,attention_discount_alpha=40,attention_discount_mode=candidate_to_selected,attention_discount_score_rule=additive,attention_discount_selected_uncertainty=confidence_gap,attention_discount_aggregation=sequential,attention_capture_aggregation=last_layer_mean,attention_discount_base_alg=maskgit_plus,temperature=0.0,top_p=1.0",
+    "batch_size": "4",
+    "batch_sizes": [],
+    "device": null,
+    "use_cache": null,
+    "limit": 100000.0,
+    "bootstrap_iters": 100000,
+    "gen_kwargs": null,
+    "random_seed": 0,
+    "numpy_seed": 1234,
+    "torch_seed": 1234,
+    "fewshot_seed": 1234
+  },
+  "git_hash": "ba936d2",
+  "date": 1796616344.21381,
+  "pretty_env_info": "PyTorch version: 2.15.0+cu132\nIs debug build: False\nCUDA used to build PyTorch: 13.2\nROCm SDK used to build PyTorch: N/A\nHIP used to build PyTorch: N/A\n\nOS: Debian GNU/Linux 13 (trixie) (x86_64)\nGCC version: (Debian 14.2.0-19) 14.2.0\nClang version: Could not collect\nCMake version: Could not collect\nLibc version: glibc-2.41\n\nPython version: 3.12.16 (main, Oct 26 2026, 22:51:49) [GCC 14.2.0] (64-bit runtime)\nPython platform: Linux-4.19.0-gvisor-x86_64-with-glibc2.41\nIs CUDA available: True\nCUDA runtime version: Could not collect\nCUDA_MODULE_LOADING set to: \nGPU models and configuration: GPU 0: NVIDIA L4\nNvidia driver version: Could not collect\ncuDNN version: Could not collect\nIs XPU available: False\nHIP runtime version: N/A\nMIOpen runtime version: N/A\nIs XNNPACK available: False\nCaching allocator config: {'PYTORCH_CUDA_ALLOC_CONF': 'expandable_segments:True'}\n\nCPU:\nArchitecture:        x86_64\nCPU op-mode(s):      32-bit, 64-bit\nAddress sizes:       46 bits physical, 48 bits virtual\nByte Order:          Little Endian\nCPU(s):              17\nOn-line CPU(s) list: 0-16\nVendor ID:           GenuineIntel\nModel name:          unknown\nCPU family:          6\nModel:               85\nThread(s) per core:  1\nCore(s) per socket:  17\nSocket(s):           1\nStepping:            unknown\nBogoMIPS:            2200.16\nFlags:               fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm mpx avx512f avx512dq rdseed adx smap clwb avx512cd avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_vnni md_clear arch_capabilities\nHypervisor vendor:   KVM\nVirtualization type: full\nNUMA node(s):        1\nNUMA node0 CPU(s):   0-16\n\nVersions of relevant libraries:\n[pip3] numpy==1.26.4\n[pip3] nvidia-cublas==13.4.1.3\n[pip3] nvidia-cuda-cupti==13.2.86\n[pip3] nvidia-cuda-nvrtc==13.2.86\n[pip3] nvidia-cuda-runtime==13.2.86\n[pip3] nvidia-cudnn-cu13==9.26.0.51\n[pip3] nvidia-cufft==12.2.0.57\n[pip3] nvidia-cusolver==12.2.0.11\n[pip3] nvidia-cusparse==12.7.10.12\n[pip3] nvidia-cusparselt-cu13==0.8.1\n[pip3] nvidia-nccl-cu13==2.30.7\n[pip3] nvidia-nvjitlink==13.5.37\n[pip3] nvidia-nvtx==13.2.86\n[pip3] torch==2.15.0\n[pip3] triton==3.9.0\n[conda] Could not collect",
+  "transformers_version": "4.57.1",
+  "upper_git_hash": null,
+  "tokenizer_pad_token": [
+    "<|endoftext|>",
+    "126081"
+  ],
+  "tokenizer_eos_token": [
+    "<|endoftext|>",
+    "126081"
+  ],
+  "tokenizer_bos_token": [
+    "<|startoftext|>",
+    "126080"
+  ],
+  "eot_token_id": null,
+  "max_length": 2048,
+  "task_hashes": {},
+  "model_source": "llada_dist",
+  "model_name": "GSAI-ML/LLaDA-8B-Base",
+  "model_name_sanitized": "GSAI-ML__LLaDA-8B-Base",
+  "system_instruction": null,
+  "system_instruction_sha": null,
+  "fewshot_as_multiturn": false,
+  "chat_template": null,
+  "chat_template_sha": null,
+  "start_time": 18.623201715,
+  "end_time": 3156.470956794,
+  "total_evaluation_time_seconds": "3137.847755079"
+}
