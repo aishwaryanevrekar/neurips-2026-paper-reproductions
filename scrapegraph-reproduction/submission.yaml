@@ -1,0 +1,40 @@
+schema: neurips26-repro/v1
+paper:
+  id: "2602.15189"
+  official_code:
+    url: https://github.com/ScrapeGraphAI/scrapegraph-100k-paper
+    sha: 4a9af3492a76946e8918f3fbb6ddf063f643f291
+env:
+  kind: pip
+  base_image: python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+  data:
+    - hub_id: scrapegraphai/scrapegraph-100k-finetuning
+      revision: 6d2e63dfa6e28cf575fbf096e0def71a544141ee
+    - hub_id: Qwen/Qwen3-1.7B
+      revision: 70d244cc86ccca08cf5af4e1e306ecf908b1ad5e
+    - hub_id: scrapegraphai/sgai-qwen3-1.7b
+      revision: fadf46f3e11cf650f281019fa39211acf058681c
+compute:
+  hardware: "1x NVIDIA L4 24GB on Modal"
+  gpu_hours: 5
+claims:
+  - id: 2602.15189/c1
+    anchor: Table 2
+    scale: full
+    entrypoint: claims/table2/run.sh
+    runtime_s: 5400
+    verdict: verified
+    confidence: 0.95
+    deterministic: true
+    justification: "Independent rerun of the released fine-tuned and untuned checkpoints with identical prompts and greedy decoding on 2,761 test rows (paper filtered to 2,714; ours kept all rows passing the 8,192-token filter). Schema compliance gain +12.42pp vs paper +12.13pp; key F1 gain +15.65pp vs +15.23pp. Both deltas within ~0.4pp of the paper's Table 2."
+provenance:
+  harness: other
+  models:
+    - devin (SWE-2 Max)
+  human_involvement: steering
+  consulted_other_repros: false
+  trace: https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/scrapegraph-adas-agent-trace
+consent:
+  license: mit
+  pii_scrubbed: true
+  terms_accepted: true

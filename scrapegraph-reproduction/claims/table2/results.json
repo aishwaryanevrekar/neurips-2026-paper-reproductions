@@ -1,0 +1,14 @@
+{
+  "claim_id": "2602.15189/c1",
+  "deterministic": true,
+  "quantities": [
+    {"key": "schema_compliance_base", "paper_value": 79.54, "measured": [79.03], "unit": "%", "direction": "higher_is_better", "tolerance": {"abs": 1.5}},
+    {"key": "schema_compliance_ft", "paper_value": 91.67, "measured": [91.45], "unit": "%", "direction": "higher_is_better", "tolerance": {"abs": 1.5}},
+    {"key": "schema_compliance_gain_pp", "paper_value": 12.13, "measured": [12.42], "unit": "pp", "direction": "higher_is_better", "tolerance": {"abs": 1.5}},
+    {"key": "key_f1_base", "paper_value": 73.43, "measured": [72.69], "unit": "%", "direction": "higher_is_better", "tolerance": {"abs": 1.5}},
+    {"key": "key_f1_ft", "paper_value": 88.66, "measured": [88.34], "unit": "%", "direction": "higher_is_better", "tolerance": {"abs": 1.5}},
+    {"key": "key_f1_gain_pp", "paper_value": 15.23, "measured": [15.65], "unit": "pp", "direction": "higher_is_better", "tolerance": {"abs": 1.5}}
+  ],
+  "n_evaluated": 2761,
+  "verdict": "verified"
+}

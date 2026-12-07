@@ -1,0 +1,14 @@
+torch==2.6.0
+transformers==4.57.1
+lm_eval==0.4.8
+accelerate==0.34.2
+datasets==3.6.0
+numpy==1.26.4
+pyarrow==20.0.0
+tqdm==4.67.1
+antlr4-python3-runtime==4.11
+math_verify==0.8.5
+sympy==1.14.0
+hf_xet==1.1.10
+hf_transfer==0.1.9
+safetensors==0.5.3
