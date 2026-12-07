@@ -89,6 +89,29 @@ rule, so the patch cannot affect results. Fully documented in
 
 ---
 
+
+## 📸 See it in action
+
+<table>
+<tr>
+<td width="50%" align="center">
+<a href="https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/adas-2606-10829-explainer">
+<img src="assets/adas-explainer-app.png" alt="ADAS Explainer — step-by-step token unmasking visualizer" width="100%"/>
+<br/><b>🧩 ADAS Unmasking Explainer</b><br/>
+<sub>step through diffusion decoding, token by token</sub>
+</a>
+</td>
+<td width="50%" align="center">
+<a href="https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/adas-2606-10829-repro">
+<img src="assets/adas-repro-card.png" alt="ADAS reproduction card — upstream bug writeup" width="100%"/>
+<br/><b>📄 Reproduction Card</b><br/>
+<sub>the upstream bug fix, documented for judges</sub>
+</a>
+</td>
+</tr>
+</table>
+
+---
 ## 🏗️ Architecture
 
 ```mermaid
