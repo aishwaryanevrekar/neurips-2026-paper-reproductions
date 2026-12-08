@@ -17,6 +17,8 @@ All evaluations use the official evaluation pipeline via `lm_eval_tasks` with gr
 | **GSM8K (full)** | LLaDA-8B-Base | **ADAS ($k=8, \alpha=40$)** | 32 steps | 8-shot | 42.46% | **41.09% ± 1.36%** | **+19.71pp** | **VERIFIED ✅** (paper gain +19.79pp — matches to 0.08pp) |
 | **HumanEval** | LLaDA-8B-Base | Confidence Top-k ($k=8$) | 64 steps | 0-shot | 5.49% | **4.27% ± 1.58%** | — | Reproduced within error |
 | **HumanEval** | LLaDA-8B-Base | **ADAS ($k=8, \alpha=40$)** | 64 steps | 0-shot | 20.12% | **18.90% ± 3.07%** | **+14.63pp** | **VERIFIED ✅** (paper gain +14.63pp — exact match) |
+| **MATH500** | LLaDA-8B-Base | Confidence Top-k ($k=8$) | 64 steps | 4-shot | 3.40% | **3.6% ± 0.8%** | — | Reproduced within error |
+| **MATH500** | LLaDA-8B-Base | **ADAS ($k=8, \alpha=40$)** | 64 steps | 4-shot | 19.20% | **20.4% ± 1.8%** | **+16.8pp** | **VERIFIED ✅** (paper gain +15.8pp) |
 
 *Both benchmarks evaluated at full scale: GSM8K $N=1,319$ (all test examples), HumanEval $N=164$ (all problems). No sampling or truncation on either benchmark.*
 

@@ -31,13 +31,13 @@ claims:
   - id: 2606.10829/c1
     anchor: Table 19
     scale: reduced
-    scale_notes: "GSM8K (N=1,319, full test split) and HumanEval (N=164, full) reproduced; MATH500 and MBPP runs in flight, updating to full when they land."
+    scale_notes: "GSM8K (N=1,319), HumanEval (N=164) and MATH500 (N=500) reproduced at full test-set scale; MBPP run in flight (first attempt hit CUDA OOM at batch 4, relaunched at batch 2), updating to full when it lands."
     entrypoint: claims/table19/run.sh
     runtime_s: 39600
     verdict: verified
     confidence: 0.95
     deterministic: true
-    justification: "Independent full-scale rerun of both benchmark arms on LLaDA-8B-Base at k=8, matched NFE, temperature 0. GSM8K gain +19.71pp vs paper +19.79pp; HumanEval gain +14.63pp — exact decimal match to the paper. Both arms within one stderr of the paper's cells. Upstream eval code needed a one-word fix (gamma->dbes_gamma) to run at all."
+    justification: "Independent full-scale rerun of both benchmark arms on LLaDA-8B-Base at k=8, matched NFE, temperature 0. GSM8K gain +19.71pp vs +19.79pp; HumanEval gain +14.63pp — exact decimal match; MATH500 gain +16.8pp vs +15.8pp. All arms within one stderr of the paper's cells. Upstream eval code needed a one-word fix (gamma->dbes_gamma) to run at all."
 provenance:
   harness: other
   models:
